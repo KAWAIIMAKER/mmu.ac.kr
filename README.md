@@ -2,11 +2,12 @@
 <a href="https://www.youtube.com/@%EA%B5%AD%EB%A6%BD%EB%AA%A9%ED%8F%AC%ED%95%B4%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90MMU"><img src="https://postfiles.pstatic.net/MjAyMDEyMDVfMjc4/MDAxNjA3MTU3NTUxMjMw.ZElT2N_t4K2wwF0tpKE5gBGw-5-U-urhjiug_xQBfCMg.76Rb6cZgDd5RHobBFr8XNXQ2banGleMcrLxMY4LF7g4g.PNG.badasemi/%EB%B0%94%EB%8B%A4%EC%84%B8%EB%AF%B8_%EC%8B%9C%EC%9E%91_%EB%B0%B0%EB%84%88.png?type=w773" width="773" height="286"></a>
 
 </n>(영문판: https://github.com/KAWAIIMAKER/kawaiimaker)
-> **Ver 260911.01**
+> **Ver 261231.01**
 > 
 > **Made by @wjs9.22 (instagram) / 항해정보시스템학부 72기**
 > <br>#comment: 작성자는 실습 2026년 9월 15일부터 2027년 n월 까지... [GLOVIS SUCCESS/IMO 9964285] <br>후배님들도 3학년 여유기간에 졸업요건 (*토익, 각종 자격증) 맞추는 걸 추천드립니다.
 ><br><img src="https://github.com/user-attachments/assets/431ade50-5a2c-49dc-82b1-431b51c38a32"  width="150" height="200">
+><br>실습 ㅈ뺑이중에 업데이트 예정입니다. (AI 트렌드 반영, UI 및 가독성 개선)
 > 
 > 원래 제작 목적은 바다세미 영상부서의 인계자료였으나, 후배님들을 위해 **학교생활&실습 꿀팁**도 같이 **포함**하겠습니다. (5장 Reference 참고)<br>
 > `Adobe Premiere Pro` 및 `CAPCUT` 기준으로 작성되었습니다.
